@@ -547,7 +547,7 @@ private:
 
 public:
     ChessBoard() : board(8, vector<shared_ptr<Piece>>(8, nullptr)), currentPlayer(Color::WHITE),
-                   halfMoveClock(0), fullMoveNumber(1)
+                halfMoveClock(0), fullMoveNumber(1)
     {
         initializeBoard();
         saveBoardState();
@@ -952,9 +952,9 @@ public:
 
             if (board.isCheckmate(board.getCurrentPlayer()))
             {
-                cout << "Checkmate! "
-                     << (board.getCurrentPlayer() == Color::WHITE ? "Black" : "White")
-                     << " wins!\n";
+                cout<< "Checkmate! "
+                    << (board.getCurrentPlayer() == Color::WHITE ? "Black" : "White")
+                    << " wins!\n";
                 gameOver = true;
                 continue;
             }
